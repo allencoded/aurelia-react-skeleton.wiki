@@ -1,1 +1,1 @@
-Welcome to the aurelia-react-skeleton wiki!
+Welcome to the aurelia-react-skeleton wiki! Start [here](https://github.com/allencoded/aurelia-react-skeleton/wiki/Aurelia-with-React-using-Webpack)!
